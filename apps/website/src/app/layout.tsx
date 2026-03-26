@@ -1,4 +1,4 @@
-import "./globals.css"
+import "./globals.css";
 import { ClientProviders } from "@website/components/ClientProviders"
 
 export default function Layout({ children }: { children: React.ReactNode }) {

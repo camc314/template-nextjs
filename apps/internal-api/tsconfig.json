@@ -1,11 +1,13 @@
 {
   "compilerOptions": {
-    "lib": ["esnext"],
+    "lib": [
+      "esnext"
+    ],
     "target": "ESNext",
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
-    "noEmit": true,
+    // "noEmit": true,
     "esModuleInterop": true,
     "module": "ESNext",
     "moduleResolution": "bundler",
@@ -15,16 +17,31 @@
     "incremental": true,
     "allowImportingTsExtensions": false,
     "paths": {
-      "@api/internal/*": ["./src/*"],
-      "@template-nextjs/db/*": ["../../packages/db/src/*"],
-      "@lib/dao/*": ["../../lib/typescript/dao/src/*"]
+      "@api/internal/*": [
+        "./src/*"
+      ],
+      "@template-nextjs/db/*": [
+        "../../packages/db/src/*"
+      ],
+      "@lib/dao/*": [
+        "../../lib/typescript/dao/src/*"
+      ]
     },
     "rootDir": "./src",
     "outDir": "./build",
     "composite": true,
     "declaration": true
   },
-  "include": ["**/*.ts", "**/*.json"],
-  "exclude": ["node_modules"],
-  "references": [{ "path": "../../lib/typescript/dao" }]
+  "include": [
+    "**/*.ts",
+    "**/*.json"
+  ],
+  "exclude": [
+    "node_modules"
+  ],
+  "references": [
+    {
+      "path": "../../lib/typescript/dao"
+    }
+  ]
 }
